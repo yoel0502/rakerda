@@ -1,109 +1,45 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RAKERDA BPD II GSJA JATIM</title>
-
-  <link rel="icon" href="https://gsjaindonesia.wordpress.com/wp-content/uploads/2011/08/logo-gsjagsja-indonesiagssjalogo.jpg">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>rakerda</title>
+  <link rel="icon" href="https://ridergalau.id/wp-content/uploads/2026/02/Logo-GSJA"/>
   <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
+    html, body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      background: linear-gradient(135deg, #0b1935, #183d70);
-      color: white;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-
-    .container {
-      background: white;
-      color: #172b4d;
+      padding: 0;
       width: 100%;
-      max-width: 500px;
-      padding: 40px 30px;
-      border-radius: 20px;
-      text-align: center;
-      box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+      height: 100%;
+      background-color: #eee;
+      overflow: hidden; /* Mencegah scroll ganda */
     }
 
-    .logo {
-      width: 75px;
-      margin-bottom: 20px;
+    .iframe-container {
+      width: 100%;
+      height: 100dvh; /* Menggunakan dvh agar pas di mobile browser */
+      overflow: hidden;
     }
 
-    h1 {
-      font-size: 25px;
-      margin-bottom: 10px;
-    }
-
-    p {
-      color: #64748b;
-      line-height: 1.6;
-    }
-
-    .btn {
+    iframe {
       display: block;
-      margin-top: 25px;
-      padding: 16px;
-      border-radius: 12px;
-      text-decoration: none;
-      color: white;
-      font-weight: bold;
-      background: linear-gradient(90deg, #173f82, #3478df);
-    }
-
-    .btn:hover {
-      opacity: 0.9;
-    }
-
-    .footer {
-      margin-top: 25px;
-      font-size: 12px;
-      color: #94a3b8;
+      width: 100%;
+      height: 100%;
+      border: none;
     }
   </style>
 </head>
-
 <body>
-
-  <div class="container">
-
-    <img
-      class="logo"
-      src="https://gsjaindonesia.wordpress.com/wp-content/uploads/2011/08/logo-gsjagsja-indonesiagssjalogo.jpg"
-      alt="Logo GSJA">
-
-    <h1>PORTAL RAKERDA</h1>
-
-    <h3>BPD II GSJA JAWA TIMUR</h3>
-
-    <p>
-      Selamat datang di Sistem Presensi Digital RAKERDA.
-      Silakan klik tombol di bawah untuk masuk ke aplikasi.
-    </p>
-
-    <a
-      class="btn"
-      href="https://script.google.com/macros/s/AKfycbwejZEVM3lnuRVzF3J248_Pc8QZuLUejZCw7XDJKrRdUZ89nl8SYXN0QsrMrpUkY9Gz/exec">
-      MASUK KE APLIKASI →
-    </a>
-
-    <div class="footer">
-      BPD II GSJA JAWA TIMUR<br>
-      Sistem Presensi Digital RAKERDA 2027
-    </div>
-
+  <div class="iframe-container">
+    <iframe
+      id="app"
+      src="https://script.google.com/macros/s/AKfycbwejZEVM3lnuRVzF3J248_Pc8QZuLUejZCw7XDJKrRdUZ89nl8SYXN0QsrMrpUkY9Gz/exec"
+      scrolling="yes"
+      allowfullscreen="true"
+      webkitallowfullscreen="true"
+      mozallowfullscreen="true"
+      allow="fullscreen; camera; microphone; display-capture; geolocation;">
+    </iframe>
   </div>
-
 </body>
 </html>
